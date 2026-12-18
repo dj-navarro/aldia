@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blinda tu WhatsApp</title>
+<meta name="claude:search" content="Guía breve en español para proteger una cuenta de WhatsApp en cuatro ajustes: verificación en dos pasos, dispositivos vinculados, no compartir el código de 6 cifras y confirmar por teléfono las peticiones de dinero. Incluye qué hacer si ya te han robado la cuenta y la línea 017 de ayuda en ciberseguridad. Página móvil con un teléfono dibujado y pasos numerados, estilo guía de consumo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8ef,#16120d);--ink:light-dark(#1d1710,#fbefe2);--soft:light-dark(#6b5a48,#c9b6a2);--card:light-dark(#ffffff,#221b14);--line:light-dark(#f0dcc6,#3a2e22);--or:#ff8a3d;--ye:#ffd23f;--gr:#3ddc97;--bl:#4cc9f0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,5vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1040px;margin:0 auto}
+header{background:var(--or);color:#1d1003}
+.brand{font-weight:800;font-size:18px;margin:0 0 18px}
+.brand span{color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,56px);align-items:center}
+h1{font-size:clamp(36px,7vw,56px);line-height:1.04;margin:0 0 14px;font-weight:800;letter-spacing:-.02em}
+.lead{font-size:19px;margin:0 0 18px;max-width:34ch}
+.meta{font-size:14px;margin:0;opacity:.85}
+.phone{width:min(100%,280px);margin-inline:auto;display:block;filter:drop-shadow(0 18px 24px rgba(60,25,0,.28))}
+h2{font-size:clamp(26px,4.5vw,36px);line-height:1.1;margin:0 0 20px;font-weight:800;letter-spacing:-.01em}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 18px 72px;position:relative}
+.steps .n{position:absolute;left:16px;top:16px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:20px;color:#1d1003}
+.steps h3{margin:0 0 6px;font-size:20px;line-height:1.2}
+.steps p{margin:0 0 8px;color:var(--soft)}
+.steps p:last-child{margin-bottom:0}
+.path{display:block;margin-top:6px;font-size:15px;color:var(--ink)}
+.path b{font-weight:600}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:99px;background:var(--line);color:var(--ink);margin-right:6px}
+.help{background:var(--ye);color:#1d1003}
+.help ol{margin:0 0 22px;padding-left:22px;display:grid;gap:10px;max-width:62ch}
+.call{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 22px;align-items:center;background:#1d1003;color:#fff8ef;border-radius:22px;padding:22px 24px}
+.call .big{font-size:clamp(56px,12vw,88px);font-weight:800;line-height:1;color:var(--ye);grid-row:span 2}
+.call p{margin:0}
+.call a{color:#fff8ef}
+.src{font-size:15px;color:var(--soft)}
+.src ul{padding-left:20px;margin:8px 0 18px}
+.src a{color:inherit}
+footer{border-top:1px solid var(--line)}
+footer p{margin:0;font-size:15px;color:var(--soft)}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}.phone{width:min(70%,230px)}.call{grid-template-columns:minmax(0,1fr)}.call .big{grid-row:auto}}
+</style>
+</head>
+<body>
+
+<header class="band">
+  <div class="wrap">
+    <p class="brand">al<span>Día</span></p>
+    <div class="hero">
+      <div>
+        <h1>Blinda tu WhatsApp en 3 minutos</h1>
+        <p class="lead">Cuatro ajustes para que nadie se quede con tu cuenta ni pida dinero en tu nombre a tus contactos.</p>
+        <p class="meta">Revisado el 18 de diciembre de 2026 con la ayuda oficial de WhatsApp y de INCIBE. Los menús pueden cambiar con las actualizaciones.</p>
+      </div>
+      <svg class="phone" viewBox="0 0 240 440" role="img" aria-label="Teléfono con la verificación en dos pasos activada">
+        <rect x="8" y="8" width="224" height="424" rx="34" fill="#1d1003"/>
+        <rect x="20" y="22" width="200" height="396" rx="24" fill="#fff8ef"/>
+        <rect x="92" y="30" width="56" height="10" rx="5" fill="#1d1003"/>
+        <text x="38" y="78" font-family="Inter,sans-serif" font-size="15" font-weight="800" fill="#1d1003">Cuenta</text>
+        <rect x="34" y="96" width="172" height="74" rx="14" fill="#ffffff" stroke="#f0dcc6"/>
+        <text x="48" y="126" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" fill="#1d1003">Verificación</text>
+        <text x="48" y="144" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" fill="#1d1003">en dos pasos</text>
+        <rect x="150" y="120" width="42" height="24" rx="12" fill="#3ddc97"/>
+        <circle cx="180" cy="132" r="9" fill="#fff"/>
+        <rect x="34" y="182" width="172" height="52" rx="14" fill="#ffffff" stroke="#f0dcc6"/>
+        <text x="48" y="213" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" fill="#1d1003">Dispositivos vinculados</text>
+        <rect x="34" y="246" width="172" height="52" rx="14" fill="#ffffff" stroke="#f0dcc6"/>
+        <text x="48" y="277" font-family="Inter,sans-serif" font-size="12.5" font-weight="600" fill="#6b5a48">Correo de recuperación</text>
+        <g transform="translate(120 360)">
+          <path d="M0-46 L38-32 V2 C38 26 20 40 0 48 C-20 40 -38 26 -38 2 V-32 Z" fill="#ff8a3d"/>
+          <path d="M0-46 L38-32 V2 C38 26 20 40 0 48 Z" fill="#e8742a"/>
+          <rect x="-13" y="-6" width="26" height="22" rx="4" fill="#1d1003"/>
+          <path d="M-8-6 V-14 a8 8 0 0 1 16 0 V-6" fill="none" stroke="#1d1003" stroke-width="4"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="band">
+    <div class="wrap">
+      <h2>Los 4 ajustes</h2>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </section>
+
+  <section class="band help">
+    <div class="wrap">
+      <h2>Si ya te ha pasado</h2>
+      <ol>
+        <li><b>Recupera la cuenta.</b> Abre WhatsApp, toca «Volver a iniciar sesión», escribe tu número y el código de 6 cifras que te llega por SMS o llamada. Al hacerlo se cierra la sesión en todos los demás dispositivos. Cambiar la contraseña no echa al intruso: solo lo hace el código.</li>
+        <li><b>Avisa a tu familia y amigos</b> de que alguien puede estar escribiéndoles como si fueras tú.</li>
+        <li><b>Pide ayuda gratis</b> en la línea de INCIBE.</li>
+      </ol>
+      <div class="call">
+        <span class="big">017</span>
+        <p><b>Tu Ayuda en Ciberseguridad (INCIBE).</b> Gratuita y confidencial, de 8:00 a 23:00 todos los días del año.</p>
+        <p>También por WhatsApp al 900 116 117 o por Telegram en @INCIBE017.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band src">
+    <div class="wrap">
+      <h2>Fuentes</h2>
+      <ul>
+        <li><a href="https://faq.whatsapp.com/1920866721452534">WhatsApp: cómo activar la verificación en dos pasos</a></li>
+        <li><a href="https://faq.whatsapp.com/1428782138011916">WhatsApp: revisar y desvincular dispositivos</a></li>
+        <li><a href="https://faq.whatsapp.com/1131652977717250">WhatsApp: cómo recuperar una cuenta comprometida</a></li>
+        <li><a href="https://www.incibe.es/linea-de-ayuda-en-ciberseguridad">INCIBE: Tu Ayuda en Ciberseguridad (017)</a></li>
+        <li><a href="https://www.incibe.es/ciudadania/avisos/los-ciberdelincuentes-estan-utilizando-cuentas-de-whatsapp-en-iphone-sin">INCIBE: aviso sobre cuentas de WhatsApp usadas para pedir dinero</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="band">
+  <div class="wrap"><p>alDía · Lo que cambia hoy, en un minuto. Esta guía es informativa y no está hecha ni patrocinada por WhatsApp.</p></div>
+</footer>
+
+<script>
+{
+  const steps = [
+    { c: "var(--gr)", t: "Activa la verificación en dos pasos",
+      p: "Así, aunque alguien consiga el código de tu SMS, necesita también tu contraseña. Añade un correo por si la olvidas.",
+      a: "<b>⋮</b> → Ajustes → Cuenta → Verificación en dos pasos",
+      i: "Ajustes (o «Tú») → Cuenta → Verificación en dos pasos" },
+    { c: "var(--bl)", t: "Revisa los dispositivos vinculados",
+      p: "Si aparece un ordenador o un móvil que no reconoces, tócalo y elige «Cerrar sesión».",
+      a: "<b>⋮</b> → Dispositivos vinculados",
+      i: "Ajustes → Dispositivos vinculados" },
+    { c: "var(--ye)", t: "No compartas nunca el código de 6 cifras",
+      p: "Ni con amigos ni con familia. Si te llega un SMS con un código que no has pedido, alguien está intentando registrar tu número." },
+    { c: "var(--or)", t: "Si te piden dinero con prisa, llama antes",
+      p: "Aunque el mensaje venga de un contacto tuyo. Una llamada de voz de 30 segundos confirma si es esa persona." }
+  ];
+  document.getElementById("steps").innerHTML = steps.map((s, k) =>
+    `<li><span class="n" style="background:${s.c}">${k + 1}</span><h3>${s.t}</h3><p>${s.p}</p>` +
+    (s.a ? `<span class="path"><span class="tag">Android</span>${s.a}</span><span class="path"><span class="tag">iPhone</span>${s.i}</span>` : "") +
+    `</li>`).join("");
+}
+</script>
+</body>
+</html>
